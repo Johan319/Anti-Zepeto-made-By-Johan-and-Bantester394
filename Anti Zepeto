@@ -1,17 +1,15 @@
-
-
-local Libary = loadstring(game:HttpGet("https://raw.githubusercontent.com/tbao143/Library-ui/refs/heads/main/Redzhubui"))()
-workspace.FallenPartsDestroyHeight = -math.huge
-
-local Window = Libary:MakeWindow({
+local redzlib = loadstring(game:HttpGet("https://api.lumi.new/v1/functions/p411936918378364928/getScript?id=69b47c6255502c3e6742f863"))()
+local Window = redzlib:MakeWindow({
     Title = "Anti Zepeto Military",
-    SubTitle = "by: Bantester 394 and Johan",
-    LoadText = "Loading Anti Zepeto Military",
-    Flags = "AntiZepetoMilitary",
-    Color = Color3.fromRGB(255, 220, 0)
+    SubTitle = "Bantester 394 and Johan",
+    SaveFolder = "AntiZepetoMilitary",
+    Color = Color3.fromRGB(255, 255, 0), -- Yellow theme (Anti-Zepeto)
+    AccentColor = Color3.fromRGB(255, 220, 0),
+    BackgroundColor = Color3.fromRGB(30, 30, 0),
+    TextColor = Color3.fromRGB(255, 255, 0),
 })
 Window:AddMinimizeButton({
-    Button = { Image = "rbxassetid://131669852271916", BackgroundTransparency = 0 },
+    Button = { Image = "rbxassetid://130633648074677", BackgroundTransparency = 0 },
     Corner = { CornerRadius = UDim.new(35, 1) },
 })
 
@@ -19,11 +17,11 @@ local InfoTab = Window:MakeTab({ Title = "Info", Icon = "rbxassetid://1530913847
 
 
 
-InfoTab:AddSection({ "Script Information" })
-InfoTab:AddParagraph({ "Owner / Developer:", "Bantester 394 and Johan" })
-InfoTab:AddParagraph({ "Collaborations:", "Blue, sukuna, Magekko, Darkness, Star, Toddy" })
-InfoTab:AddParagraph({ "You are using:", "Anti Zepeto Military" })
-InfoTab:AddParagraph({"Your executor:", executor})
+InfoTab:AddSection({ "Credits" })
+InfoTab:AddParagraph({ "", "Anti Zepeto Military - Yellow Edition" })
+InfoTab:AddParagraph({ "Made by Bantester 394 and Johan", "Anti-Zepeto script - do not copy or imitate" })
+InfoTab:AddParagraph({ "", "" })
+InfoTab:AddParagraph({"", executor})
 
 InfoTab:AddSection({ "Rejoin" })
 InfoTab:AddButton({
@@ -36,7 +34,7 @@ InfoTab:AddButton({
 
 
 
-local TrollTab = Window:MakeTab({ Title = "Troll Scripts", Icon = "rbxassetid://13364900349" })
+local TrollTab = Window:MakeTab({ Title = "Scripts Trolls", Icon = "rbxassetid://13364900349" })
 
 
 TrollTab:AddSection({ "Black Hole" })
@@ -9176,12 +9174,12 @@ ToolsTab:AddButton({
 
 local UniversalTab = Window:MakeTab({"Universal Scripts", "plane"})
 
--- SeÃ§Ã£o para Scripts Universais
+-- Universal Scripts Section
 Section = UniversalTab:AddSection({
     Name = "Universal Scripts"
 })
 
--- BotÃ£o para Rael Hub Brook
+-- Button for Rael Hub Brook
 UniversalTab:AddButton({
     Name = "Rael Hub Brook",
     Callback = function()
@@ -9189,7 +9187,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para ShiftLock
+-- Button for ShiftLock
 UniversalTab:AddButton({
     Name = "ShiftLock",
     Callback = function()
@@ -9197,7 +9195,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para Ghost Hub
+-- Button for Ghost Hub
 UniversalTab:AddButton({
     Name = "Ghost Hub",
     Callback = function()
@@ -9205,7 +9203,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para Infinite Yield
+-- Button for Infinite Yield
 UniversalTab:AddButton({
     Name = "InfiniteYield - Cmd",
     Callback = function()
@@ -9213,7 +9211,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para TP Tool
+-- Button for TP Tool
 UniversalTab:AddButton({
     Name = "TP Tool",
     Callback = function()
@@ -9221,7 +9219,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para Fly Gui
+-- Button for Fly Gui
 UniversalTab:AddButton({
     Name = "Fly Gui",
     Callback = function()
@@ -9229,7 +9227,7 @@ UniversalTab:AddButton({
     end
 })
 
--- BotÃ£o para Nameless Admin 
+-- Button for Nameless Admin 
 UniversalTab:AddButton({
     Name = "Nameless Admin - Cmd",
     Callback = function()
