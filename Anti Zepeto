@@ -3,9 +3,9 @@ local Window = redzlib:MakeWindow({
     Title = "Anti Zepeto Military",
     SubTitle = "Bantester 394 and Johan",
     SaveFolder = "AntiZepetoMilitary",
-    Color = Color3.fromRGB(255, 255, 0), -- Yellow theme (Anti-Zepeto)
+    Color = Color3.fromRGB(255, 255, 0),
     AccentColor = Color3.fromRGB(255, 220, 0),
-    BackgroundColor = Color3.fromRGB(30, 30, 0),
+    BackgroundColor = Color3.fromRGB(20, 20, 0),
     TextColor = Color3.fromRGB(255, 255, 0),
 })
 Window:AddMinimizeButton({
@@ -18,10 +18,7 @@ local InfoTab = Window:MakeTab({ Title = "Info", Icon = "rbxassetid://1530913847
 
 
 InfoTab:AddSection({ "Credits" })
-InfoTab:AddParagraph({ "", "Anti Zepeto Military - Yellow Edition" })
-InfoTab:AddParagraph({ "Made by Bantester 394 and Johan", "Anti-Zepeto script - do not copy or imitate" })
-InfoTab:AddParagraph({ "", "" })
-InfoTab:AddParagraph({"", executor})
+InfoTab:AddParagraph({ "Discord", "https://discord.gg/gAPNEKvvp" })
 
 InfoTab:AddSection({ "Rejoin" })
 InfoTab:AddButton({
@@ -218,8 +215,8 @@ Gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 
 Main.Name = "Main"
 Main.Parent = Gui
-Main.BackgroundColor3 = Color3.fromRGB(75, 75, 75)
-Main.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Main.BackgroundColor3 = Color3.fromRGB(40, 35, 0)
+Main.BorderColor3 = Color3.fromRGB(20, 18, 0)
 Main.BorderSizePixel = 0
 Main.Position = UDim2.new(0.335954279, 0, 0.542361975, 0)
 Main.Size = UDim2.new(0.240350261, 0, 0.166880623, 0)
@@ -228,15 +225,15 @@ Main.Draggable = true
 
 Box.Name = "Box"
 Box.Parent = Main
-Box.BackgroundColor3 = Color3.fromRGB(95, 95, 95)
-Box.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Box.BackgroundColor3 = Color3.fromRGB(60, 55, 0)
+Box.BorderColor3 = Color3.fromRGB(20, 18, 0)
 Box.BorderSizePixel = 0
 Box.Position = UDim2.new(0.0980926454, 0, 0.218712583, 0)
 Box.Size = UDim2.new(0.801089942, 0, 0.364963502, 0)
 Box.FontFace = Font.new("rbxasset://fonts/families/SourceSansSemibold.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
 Box.PlaceholderText = "Player here"
 Box.Text = ""
-Box.TextColor3 = Color3.fromRGB(255, 255, 255)
+Box.TextColor3 = Color3.fromRGB(255, 255, 0)
 Box.TextScaled = true
 Box.TextSize = 31.000
 Box.TextWrapped = true
@@ -246,13 +243,13 @@ UITextSizeConstraint.MaxTextSize = 31
 
 Label.Name = "Label"
 Label.Parent = Main
-Label.BackgroundColor3 = Color3.fromRGB(95, 95, 95)
-Label.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Label.BackgroundColor3 = Color3.fromRGB(60, 55, 0)
+Label.BorderColor3 = Color3.fromRGB(20, 18, 0)
 Label.BorderSizePixel = 0
 Label.Size = UDim2.new(1, 0, 0.160583943, 0)
 Label.FontFace = Font.new("rbxasset://fonts/families/Nunito.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
 Label.Text = "Bring Parts | Made by: Lusquinha_067"
-Label.TextColor3 = Color3.fromRGB(255, 255, 255)
+Label.TextColor3 = Color3.fromRGB(255, 255, 0)
 Label.TextScaled = true
 Label.TextSize = 14.000
 Label.TextWrapped = true
@@ -262,14 +259,14 @@ UITextSizeConstraint_2.MaxTextSize = 21
 
 Button.Name = "Button"
 Button.Parent = Main
-Button.BackgroundColor3 = Color3.fromRGB(95, 95, 95)
-Button.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Button.BackgroundColor3 = Color3.fromRGB(60, 55, 0)
+Button.BorderColor3 = Color3.fromRGB(20, 18, 0)
 Button.BorderSizePixel = 0
 Button.Position = UDim2.new(0.183284417, 0, 0.656760991, 0)
 Button.Size = UDim2.new(0.629427791, 0, 0.277372271, 0)
 Button.Font = Enum.Font.Nunito
 Button.Text = "Bring | Off"
-Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Button.TextColor3 = Color3.fromRGB(255, 255, 0)
 Button.TextScaled = true
 Button.TextSize = 28.000
 Button.TextWrapped = true
@@ -5226,7 +5223,7 @@ botaoMinimizar.Position = UDim2.new(0, 10, 0, 10)  -- Alterado para o canto supe
 botaoMinimizar.BackgroundTransparency = 1
 botaoMinimizar.Text = "-"  -- Inicia com o sÃ­mbolo de "-"
 botaoMinimizar.TextSize = 40
-botaoMinimizar.TextColor3 = Color3.fromRGB(255, 255, 255)
+botaoMinimizar.TextColor3 = Color3.fromRGB(255, 255, 0)
 
 local botoes = {botaoFrente, botaoTras, botaoEsquerda, botaoDireita, botaoTurbo}
 
@@ -5428,7 +5425,7 @@ ddnsfbfwewefe.Position = UDim2.new(-0.000210968778, 0, -0.00395679474, 0)
 ddnsfbfwewefe.Size = UDim2.new(0, 237, 0, 27)
 ddnsfbfwewefe.Font = Enum.Font.SourceSans
 ddnsfbfwewefe.Text = "by Lusquinha_067"
-ddnsfbfwewefe.TextColor3 = Color3.fromRGB(255, 255, 255)
+ddnsfbfwewefe.TextColor3 = Color3.fromRGB(255, 255, 0)
 ddnsfbfwewefe.TextScaled = true
 ddnsfbfwewefe.TextSize = 14.000
 ddnsfbfwewefe.TextWrapped = true
@@ -5441,9 +5438,9 @@ Speed.BorderSizePixel = 0
 Speed.Position = UDim2.new(0.445025861, 0, 0.402877688, 0)
 Speed.Size = UDim2.new(0, 111, 0, 33)
 Speed.Font = Enum.Font.SourceSans
-Speed.PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+Speed.PlaceholderColor3 = Color3.fromRGB(255, 255, 0)
 Speed.Text = "50"
-Speed.TextColor3 = Color3.fromRGB(255, 255, 255)
+Speed.TextColor3 = Color3.fromRGB(255, 255, 0)
 Speed.TextScaled = true
 Speed.TextSize = 14.000
 Speed.TextWrapped = true
@@ -5456,7 +5453,7 @@ Fly.Position = UDim2.new(0.0759493634, 0, 0.705797076, 0)
 Fly.Size = UDim2.new(0, 199, 0, 32)
 Fly.Font = Enum.Font.SourceSans
 Fly.Text = "Enable"
-Fly.TextColor3 = Color3.fromRGB(255, 255, 255)
+Fly.TextColor3 = Color3.fromRGB(255, 255, 0)
 Fly.TextScaled = true
 Fly.TextSize = 14.000
 Fly.TextWrapped = true
@@ -5487,7 +5484,7 @@ Speeed.Size = UDim2.new(0, 87, 0, 32)
 Speeed.ZIndex = 0
 Speeed.Font = Enum.Font.SourceSans
 Speeed.Text = "Speed:"
-Speeed.TextColor3 = Color3.fromRGB(255, 255, 255)
+Speeed.TextColor3 = Color3.fromRGB(255, 255, 0)
 Speeed.TextScaled = true
 Speeed.TextSize = 14.000
 Speeed.TextWrapped = true
@@ -5500,7 +5497,7 @@ Stat.Position = UDim2.new(0.299983799, 0, 0.239817441, 0)
 Stat.Size = UDim2.new(0, 85, 0, 15)
 Stat.Font = Enum.Font.SourceSans
 Stat.Text = "Status:"
-Stat.TextColor3 = Color3.fromRGB(255, 255, 255)
+Stat.TextColor3 = Color3.fromRGB(255, 255, 0)
 Stat.TextScaled = true
 Stat.TextSize = 14.000
 Stat.TextWrapped = true
@@ -5527,7 +5524,7 @@ Unfly.Size = UDim2.new(0, 199, 0, 32)
 Unfly.Visible = false
 Unfly.Font = Enum.Font.SourceSans
 Unfly.Text = "Disable"
-Unfly.TextColor3 = Color3.fromRGB(255, 255, 255)
+Unfly.TextColor3 = Color3.fromRGB(255, 255, 0)
 Unfly.TextScaled = true
 Unfly.TextSize = 14.000
 Unfly.TextWrapped = true
@@ -5550,7 +5547,7 @@ Vfly.BorderSizePixel = 0
 Vfly.Size = UDim2.new(0, 57, 0, 27)
 Vfly.Font = Enum.Font.SourceSans
 Vfly.Text = "Car fly"
-Vfly.TextColor3 = Color3.fromRGB(255, 255, 255)
+Vfly.TextColor3 = Color3.fromRGB(255, 255, 0)
 Vfly.TextScaled = true
 Vfly.TextSize = 14.000
 Vfly.TextWrapped = true
@@ -5563,7 +5560,7 @@ Close.Position = UDim2.new(0.875, 0, 0, 0)
 Close.Size = UDim2.new(0, 27, 0, 27)
 Close.Font = Enum.Font.SourceSans
 Close.Text = "X"
-Close.TextColor3 = Color3.fromRGB(255, 255, 255)
+Close.TextColor3 = Color3.fromRGB(255, 255, 0)
 Close.TextScaled = true
 Close.TextSize = 14.000
 Close.TextWrapped = true
@@ -5579,7 +5576,7 @@ Minimize.Position = UDim2.new(0.75, 0, 0, 0)
 Minimize.Size = UDim2.new(0, 27, 0, 27)
 Minimize.Font = Enum.Font.SourceSans
 Minimize.Text = "-"
-Minimize.TextColor3 = Color3.fromRGB(255, 255, 255)
+Minimize.TextColor3 = Color3.fromRGB(255, 255, 0)
 Minimize.TextScaled = true
 Minimize.TextSize = 14.000
 Minimize.TextWrapped = true
@@ -5596,7 +5593,7 @@ Minimize.MouseButton1Click:Connect(Mini)
 
 Flyon.Name = "Fly on"
 Flyon.Parent = Flymguiv2
-Flyon.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Flyon.BackgroundColor3 = Color3.fromRGB(20, 18, 0)
 Flyon.BorderSizePixel = 0
 Flyon.Position = UDim2.new(0.117647067, 0, 0.550284624, 0)
 Flyon.Size = UDim2.new(0.148000002, 0, 0.314999998, 0)
@@ -5612,7 +5609,7 @@ W.Position = UDim2.new(0.134719521, 0, 0.0152013302, 0)
 W.Size = UDim2.new(0.708999991, 0, 0.499000013, 0)
 W.Font = Enum.Font.SourceSans
 W.Text = "^"
-W.TextColor3 = Color3.fromRGB(255, 255, 255)
+W.TextColor3 = Color3.fromRGB(255, 255, 0)
 W.TextScaled = true
 W.TextSize = 14.000
 W.TextWrapped = true
@@ -5675,7 +5672,7 @@ S.Rotation = 180.000
 S.Size = UDim2.new(0.708999991, 0, 0.499000013, 0)
 S.Font = Enum.Font.SourceSans
 S.Text = "^"
-S.TextColor3 = Color3.fromRGB(255, 255, 255)
+S.TextColor3 = Color3.fromRGB(255, 255, 0)
 S.TextScaled = true
 S.TextSize = 14.000
 S.TextWrapped = true
@@ -6274,7 +6271,7 @@ local colorsTable = {
     {Name = "Ciano", Color = Color3.fromRGB(0, 255, 255)},
     {Name = "Azul", Color = Color3.fromRGB(0, 0, 255)},
     {Name = "Roxo", Color = Color3.fromRGB(128, 0, 128)},
-    {Name = "Preto", Color = Color3.fromRGB(0, 0, 0)}
+    {Name = "Preto", Color = Color3.fromRGB(20, 18, 0)}
 }
 
 -- BotÃ£o para colorir o mapa
